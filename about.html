@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Suraj</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- 🔥 FONT AWESOME (ICONS) -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">Suraj</div>
+
+    <!-- 🔥 HAMBURGER -->
+    <div class="menu-toggle" id="menu-toggle">
+        <i class="fas fa-bars"></i>
+    </div>
+
+    <ul class="nav-links" id="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="experience.html">Experience</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+
+    <a href="contact.html">
+        <button class="contact-btn">Contact Me</button>
+    </a>
+</nav>
+
+<!-- 🔥 ABOUT SECTION -->
+<section class="about-section">
+
+    <div class="about-container">
+
+        <!-- LEFT -->
+        <div class="about-text">
+            <h1>About Me</h1>
+
+            <p>
+                I am an Assistant Professor specializing in 
+                <span>Data Structures</span> and <span>MERN Stack Development</span>.
+                I focus on delivering practical, industry-oriented education 
+                that helps students build real-world applications.
+            </p>
+
+            <p>
+                With strong expertise in C++, Java, and JavaScript, I guide students 
+                through hands-on learning, problem-solving, and project development.
+            </p>
+
+            <a href="Suraj.pdf" download>
+    <button class="btn exp">
+        <i class="fas fa-download"></i> Download CV
+    </button>
+</a>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="about-img">
+            <img src="about.jpeg" alt="Suraj">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- 🔥 SKILLS SECTION -->
+<section class="skills-section">
+
+    <h1>My Skills</h1>
+
+    <div class="skills-container">
+
+        <div class="skill-card">
+            <i class="fas fa-code"></i>
+            <h3>Languages</h3>
+            <p>C, C++, Java, JavaScript</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-react"></i>
+            <h3>Frontend</h3>
+            <p>HTML, CSS, Bootstrap, React.js</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-server"></i>
+            <h3>Backend</h3>
+            <p>Node.js, Express.js</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-database"></i>
+            <h3>Database</h3>
+            <p>MongoDB, MySQL</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fab fa-github"></i>
+            <h3>Tools</h3>
+            <p>Git, GitHub, VS Code</p>
+        </div>
+
+        <div class="skill-card">
+            <i class="fas fa-brain"></i>
+            <h3>Core</h3>
+            <p>Data Structures & Algorithms</p>
+        </div>
+
+    </div>
+
+</section>
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <!-- LEFT -->
+        <div class="footer-about">
+            <h2>Suraj</h2>
+            <p>
+                Assistant Professor & MERN Stack Developer focused on 
+                delivering practical, industry-ready education and building 
+                real-world applications.
+            </p>
+        </div>
+
+        <!-- QUICK LINKS -->
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <!-- CONTACT -->
+        <div class="footer-contact">
+            <h3>Contact</h3>
+            <p><i class="fas fa-envelope"></i> sgaur032@gmail.com</p>
+            <p><i class="fas fa-phone"></i> +91-9050698084</p>
+            <p><i class="fas fa-location-dot"></i> India</p>
+        </div>
+
+        <!-- SOCIAL -->
+        <div class="footer-social">
+            <h3>Follow Me</h3>
+            <a href="https://github.com/Surajgau" target="_blank">
+                <i class="fab fa-github"></i>
+            </a>
+            <a href="https://www.linkedin.com/in/suraj-gaur-829505249/" target="_blank">
+                <i class="fab fa-linkedin"></i>
+            </a>
+        </div>
+
+    </div>
+
+    <!-- BOTTOM -->
+    <div class="footer-bottom">
+        <p>© 2026 Suraj | All Rights Reserved</p>
+    </div>
+
+</footer>
+
+
+</body>
+<script>
+    const toggle = document.getElementById("menu-toggle");
+    const navLinks = document.getElementById("nav-links");
+
+    toggle.addEventListener("click", () => {
+        navLinks.classList.toggle("active");
+    });
+</script>
+</html>
