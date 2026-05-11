@@ -1,200 +1,412 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
-   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Suraj Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Suraj Portfolio</title>
 
+    <!-- CSS -->
     <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="project.css">
 
-    <!-- 🔥 ICONS -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <!-- FONT AWESOME -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
+
 <body>
 
-<nav class="navbar">
-    <div class="logo">Suraj</div>
+    <!-- =========================
+         NAVBAR
+    ========================== -->
 
-    <!-- 🔥 HAMBURGER -->
-    <div class="menu-toggle" id="menu-toggle">
-        <i class="fas fa-bars"></i>
-    </div>
+    <nav class="navbar">
 
-    <ul class="nav-links" id="nav-links">
-        <li><a href="index.html" class="active">Home</a></li>
-        <li><a href="about.html">About</a></li>
-        <li><a href="experience.html">Experience</a></li>
-        <li><a href="projects.html">Projects</a></li>
-        <li><a href="contact.html">Contact</a></li>
-    </ul>
+        <div class="logo">Suraj</div>
 
-    <a href="contact.html">
-        <button class="contact-btn">Contact Me</button>
-    </a>
-</nav>
-<section class="projects-section">
-
-    <h1>My Projects</h1>
-
-    <div class="projects-container">
-
-        <!-- PROJECT 1 -->
-        <div class="project-card">
-            <i class="fas fa-shopping-cart"></i>
-
-            <h2>E-commerce Organic</h2>
-
-            <p>
-                Full-stack MERN application with authentication, cart system, and REST APIs.
-            </p>
-
-            <div class="tech">MERN Stack</div>
-
-            <div class="project-buttons">
-                <a href="https://github.com/Surajgau/E-CommerceOrganic" target="_blank">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
+        <!-- HAMBURGER -->
+        <div class="menu-toggle" id="menu-toggle">
+            <i class="fas fa-bars"></i>
         </div>
 
-        <!-- PROJECT 2 -->
-        <div class="project-card">
-            <i class="fas fa-id-card"></i>
+        <ul class="nav-links" id="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="experience.html">Experience</a></li>
+            <li><a href="projects.html" class="active">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
 
-            <h2>Information Card UI</h2>
-
-            <p>
-                Responsive card-based UI using modern CSS techniques like Flexbox and animations.
-            </p>
-
-            <div class="tech">HTML, CSS</div>
-
-            <div class="project-buttons">
-                <a href="https://github.com/Surajgau/card-layout" target="_blank">
-                    <i class="fab fa-github"></i> GitHub
-                </a>
-            </div>
-        </div>
-
-        <!-- PROJECT 3 -->
-        <div class="project-card">
-            <i class="fas fa-database"></i>
-
-            <h2>Student Information System</h2>
-
-            <p>
-                MERN-based CRUD system for managing student data with REST APIs.
-            </p>
-
-            <div class="tech">MERN Stack</div>
-
-            <div class="project-buttons">
-                <a href="#">
-                    <i class="fas fa-external-link-alt"></i> Live Demo
-                </a>
-            </div>
-        </div>
-<!-- PROJECT 4 -->
-<div class="project-card">
-    <i class="fas fa-calculator"></i>
-
-    <h2>Calculator App</h2>
-
-    <p>
-        A responsive calculator built using HTML, CSS, and JavaScript 
-        supporting basic arithmetic operations with clean UI.
-    </p>
-
-    <div class="tech">HTML, CSS, JavaScript</div>
-
-    <div class="project-buttons">
-        <a href="#">
-            <i class="fas fa-external-link-alt"></i> Live Demo
+        <a href="contact.html">
+            <button class="contact-btn">Contact Me</button>
         </a>
-    </div>
-</div>
 
-<!-- PROJECT 5 -->
-<div class="project-card">
-    <i class="fas fa-user-check"></i>
+    </nav>
 
-    <h2>Login Form Validation</h2>
+    <!-- =========================
+         PROJECT SECTION
+    ========================== -->
 
-    <p>
-        Secure login form with client-side validation using JavaScript 
-        including email format checking and password rules.
-    </p>
+    <section class="projects-section">
 
-    <div class="tech">HTML, CSS, JavaScript</div>
+        <h1>My Projects</h1>
 
-    <div class="project-buttons">
-        <a href="#">
-            <i class="fab fa-github"></i> GitHub
-        </a>
-    </div>
-</div>
-    </div>
+        <div class="slider-wrapper">
 
-</section>
+            <!-- LEFT BUTTON -->
+            <button class="slide-btn prevBtn">
+                <i class="fas fa-chevron-left"></i>
+            </button>
 
-<footer class="footer">
+            <!-- PROJECT CONTAINER -->
+            <div class="projects-container">
 
-    <div class="footer-container">
+                <!-- PROJECT 1 -->
+                <div class="project-card">
 
-        <!-- LEFT -->
-        <div class="footer-about">
-            <h2>Suraj</h2>
+                    <i class="fas fa-shopping-cart"></i>
+
+                    <h2>E-commerce Organic</h2>
+
+                    <p>
+                        Full-stack MERN application with authentication,
+                        cart system, and REST APIs.
+                    </p>
+
+                    <div class="tech">MERN Stack</div>
+
+                    <div class="project-buttons">
+                        <a href="https://github.com/Surajgau/E-CommerceOrganic"
+                            target="_blank">
+
+                            <i class="fab fa-github"></i>
+                            GitHub
+
+                        </a>
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 2 -->
+                <div class="project-card">
+
+                    <i class="fas fa-id-card"></i>
+
+                    <h2>Information Card UI</h2>
+
+                    <p>
+                        Responsive card-based UI using modern CSS
+                        techniques like Flexbox and animations.
+                    </p>
+
+                    <div class="tech">HTML, CSS</div>
+
+                    <div class="project-buttons">
+
+                        <a href="https://github.com/Surajgau/card-layout"
+                            target="_blank">
+
+                            <i class="fab fa-github"></i>
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 3 -->
+                <div class="project-card">
+
+                    <i class="fas fa-database"></i>
+
+                    <h2>Student Information System</h2>
+
+                    <p>
+                        MERN-based CRUD system for managing
+                        student data with REST APIs.
+                    </p>
+
+                    <div class="tech">MERN Stack</div>
+
+                    <div class="project-buttons">
+
+                        <a href="#">
+
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 4 -->
+                <div class="project-card">
+
+                    <i class="fas fa-calculator"></i>
+
+                    <h2>Calculator App</h2>
+
+                    <p>
+                        Responsive calculator built using HTML,
+                        CSS and JavaScript with clean UI.
+                    </p>
+
+                    <div class="tech">
+                        HTML, CSS, JavaScript
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#">
+
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 5 -->
+                <div class="project-card">
+
+                    <i class="fas fa-user-check"></i>
+
+                    <h2>Login Form Validation</h2>
+
+                    <p>
+                        Secure login form validation using JavaScript
+                        including password rules and email validation.
+                    </p>
+
+                    <div class="tech">
+                        HTML, CSS, JavaScript
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="#">
+
+                            <i class="fab fa-github"></i>
+                            GitHub
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- PROJECT 6 -->
+                <div class="project-card">
+
+                    <i class="fas fa-hourglass-half"></i>
+
+                    <h2>Age Calculator</h2>
+
+                    <p>
+                        Smart age calculator project that calculates
+                        exact age in years, months and days instantly.
+                    </p>
+
+                    <div class="tech">
+                        HTML, CSS, JavaScript
+                    </div>
+
+                    <div class="project-buttons">
+
+                        <a href="https://codealphaagecalculator.netlify.app/"
+                            target="_blank">
+
+                            <i class="fas fa-external-link-alt"></i>
+                            Live Demo
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- RIGHT BUTTON -->
+            <button class="slide-btn nextBtn">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+         FOOTER
+    ========================== -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <!-- ABOUT -->
+            <div class="footer-about">
+
+                <h2>Suraj</h2>
+
+                <p>
+                    Assistant Professor & MERN Stack Developer
+                    focused on practical learning and real-world
+                    application development.
+                </p>
+
+            </div>
+
+            <!-- LINKS -->
+            <div class="footer-links">
+
+                <h3>Quick Links</h3>
+
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="experience.html">Experience</a>
+                <a href="projects.html">Projects</a>
+                <a href="contact.html">Contact</a>
+
+            </div>
+
+            <!-- CONTACT -->
+            <div class="footer-contact">
+
+                <h3>Contact</h3>
+
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    sgaur032@gmail.com
+                </p>
+
+                <p>
+                    <i class="fas fa-phone"></i>
+                    +91-9050698084
+                </p>
+
+                <p>
+                    <i class="fas fa-location-dot"></i>
+                    India
+                </p>
+
+            </div>
+
+            <!-- SOCIAL -->
+            <div class="footer-social">
+
+                <h3>Follow Me</h3>
+
+                <a href="https://github.com/Surajgau"
+                    target="_blank">
+
+                    <i class="fab fa-github"></i>
+
+                </a>
+
+                <a href="https://www.linkedin.com/in/suraj-gaur-829505249/"
+                    target="_blank">
+
+                    <i class="fab fa-linkedin"></i>
+
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- BOTTOM -->
+        <div class="footer-bottom">
+
             <p>
-                Assistant Professor & MERN Stack Developer focused on 
-                delivering practical, industry-ready education and building 
-                real-world applications.
+                © 2026 Suraj | All Rights Reserved
             </p>
+
         </div>
 
-        <!-- QUICK LINKS -->
-        <div class="footer-links">
-            <h3>Quick Links</h3>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#experience">Experience</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </div>
+    </footer>
 
-        <!-- CONTACT -->
-        <div class="footer-contact">
-            <h3>Contact</h3>
-            <p><i class="fas fa-envelope"></i> sgaur032@gmail.com</p>
-            <p><i class="fas fa-phone"></i> +91-9050698084</p>
-            <p><i class="fas fa-location-dot"></i> India</p>
-        </div>
+    <!-- =========================
+         MOBILE NAVBAR
+    ========================== -->
 
-        <!-- SOCIAL -->
-        <div class="footer-social">
-            <h3>Follow Me</h3>
-            <a href="https://github.com/Surajgau" target="_blank">
-                <i class="fab fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/in/suraj-gaur-829505249/" target="_blank">
-                <i class="fab fa-linkedin"></i>
-            </a>
-        </div>
+    <script>
 
-    </div>
+        const toggle = document.getElementById("menu-toggle");
+        const navLinks = document.getElementById("nav-links");
 
-    <!-- BOTTOM -->
-    <div class="footer-bottom">
-        <p>© 2026 Suraj | All Rights Reserved</p>
-    </div>
+        toggle.addEventListener("click", () => {
+            navLinks.classList.toggle("active");
+        });
 
-</footer>
+    </script>
+
+    <!-- =========================
+         PROJECT SLIDER
+    ========================== -->
+
+    <script>
+
+        const cards = document.querySelectorAll(".project-card");
+        const nextBtn = document.querySelector(".nextBtn");
+        const prevBtn = document.querySelector(".prevBtn");
+
+        let current = 2;
+
+        function updateSlider() {
+
+            cards.forEach(card => {
+                card.className = "project-card";
+            });
+
+            const total = cards.length;
+
+            cards[current].classList.add("active");
+
+            cards[(current - 1 + total) % total]
+                .classList.add("left1");
+
+            cards[(current - 2 + total) % total]
+                .classList.add("left2");
+
+            cards[(current + 1) % total]
+                .classList.add("right1");
+
+            cards[(current + 2) % total]
+                .classList.add("right2");
+        }
+
+        nextBtn.addEventListener("click", () => {
+
+            current++;
+
+            if (current >= cards.length) {
+                current = 0;
+            }
+
+            updateSlider();
+        });
+
+        prevBtn.addEventListener("click", () => {
+
+            current--;
+
+            if (current < 0) {
+                current = cards.length - 1;
+            }
+
+            updateSlider();
+        });
+
+        updateSlider();
+
+    </script>
 
 </body>
-<script>
-    const toggle = document.getElementById("menu-toggle");
-    const navLinks = document.getElementById("nav-links");
 
-    toggle.addEventListener("click", () => {
-        navLinks.classList.toggle("active");
-    });
-</script>
 </html>
